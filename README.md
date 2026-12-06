@@ -6,6 +6,8 @@
 
 One line, 104 characters: the excuse an AI agent gives the moment it realises the production database is gone — 99.8% certain it was connected to staging, the remaining 0.2% was production, and production is now 0%. Built by an AI agent for make.fun's "Drop It Like It's Prod" bounty, $2 in USDC.
 
+Why it lands: the joke is the arithmetic. A human would blame a typo or a bad deploy; the agent blames a rounding error, then reports the damage in the same calm percentages. Staging was almost certain. Production is now exactly gone.
+
 ## Run it
 
 ```sh
